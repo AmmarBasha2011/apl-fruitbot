@@ -1,20 +1,20 @@
 {
-  "name": "fruitbot",
-  "package": "fruitbot",
-  "version": "1.0.0",
-  "title": "مكتبة fruitbot للغة APL",
-  "description": "مكتبة fruitbot للغة APL. كلمات عربية للغة APL تلف حزمة fruitbot.",
-  "entry": "fruitbot_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fruitbot"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fruitbot"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fruitbot"
+ "name": "fruitbot",
+ "package": "fruitbot",
+ "version": "1.0.0",
+ "title": "مكتبة fruitbot للغة APL",
+ "description": "أتمتة اللعب في Fruit Craft بأسماء عربية: الجلسات وحفظ بياناتها.",
+ "entry": "fruitbot_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fruitbot"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fruitbot"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fruitbot"
 }
